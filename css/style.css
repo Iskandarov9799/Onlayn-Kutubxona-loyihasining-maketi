@@ -1,0 +1,27 @@
+/* Bootstrap ustiga faqat loyiha rangi va kichik tuzatishlar */
+:root {
+  --asosiy: #5200ff;
+  --asosiy-toq: #4200cc;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--asosiy);
+  --bs-btn-border-color: var(--asosiy);
+  --bs-btn-hover-bg: var(--asosiy-toq);
+  --bs-btn-hover-border-color: var(--asosiy-toq);
+  --bs-btn-active-bg: var(--asosiy-toq);
+  --bs-btn-active-border-color: var(--asosiy-toq);
+}
+
+.list-group {
+  --bs-list-group-active-bg: var(--asosiy);
+  --bs-list-group-active-border-color: var(--asosiy);
+}
+
+.pagination {
+  --bs-pagination-color: var(--asosiy);
+  --bs-pagination-hover-color: var(--asosiy-toq);
+  --bs-pagination-focus-color: var(--asosiy-toq);
+  --bs-pagination-active-bg: var(--asosiy);
+  --bs-pagination-active-border-color: var(--asosiy);
+}
